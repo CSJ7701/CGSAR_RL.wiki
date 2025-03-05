@@ -1,1 +1,3 @@
 Welcome to the CGSAR_RL wiki!
+
+This wiki is meant to walk you through the general usage of this project. See the README files in each module for general details in arguments, functions, and purpose.
