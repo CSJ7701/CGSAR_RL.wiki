@@ -1,3 +1,5 @@
 Welcome to the CGSAR_RL wiki!
 
-This wiki is meant to walk you through the general usage of this project. See the README files in each module for general details in arguments, functions, and purpose.
+This wiki is meant to walk you through the general usage of this project, outlining the steps to initialize an environment and pass that to an RL agent. See the README files in each module for general details in arguments, functions, and purpose.
+
+Navigate through the different steps and pages using the sidebar to the right.
