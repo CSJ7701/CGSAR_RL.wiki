@@ -1,0 +1,5 @@
+Once you have clone the repository to your local computer, you need to make sure that you are prepared to run the code for the first time.
+
+First, you should take a look through the =resources/settings.json= file. Make sure there is an up-to-date backup saved to =settings.json.bkp= (I would recommend just running =cp ./settings.json ./settings.json.bkp=), then read through all the settings defined within. There is no need to fully understand what each setting does, but familiarize yourself with the options that are defined, and the general structure of the file.
+
+/NOTE/: There are some credentials defined in the settings.json file. I need to move these. At some point in the future, there may be some additional setup to add those credentials.
