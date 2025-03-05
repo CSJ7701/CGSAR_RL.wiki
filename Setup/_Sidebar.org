@@ -1,7 +1,7 @@
 * Sections
-[[Home][Home]]
-
-[[Setup][Setup]]
+- [[Home][Home]]
+- [[Installation][Installation]]
 
 * Setup
-[[Installation][Installation]]
+- [[Installation][Installation]]
+- [[Setup][Setup]]  

@@ -1,2 +1,18 @@
 The very first step is installing the code from this project.
 
+Clone this repository locally to your computer:
+#+begin_src shell
+git clone https://github.com/CSJ7701/CGSAR_RL.git
+#+end_src
+
+This will create a folder named 'CGSAR_RL' in your working directory.
+Once this is created, =cd= into this directory and create a few more directories (I assume Linux commands here - I'm assuming you know how to create a directory on your operating system):
+#+begin_src shell
+  # With the CGSAR_RL directory as your working directory
+  mkdir data
+  mkdir data/frames
+  mkdir data/logs
+  mkdir data/tensorboard
+#+end_src
+
+The repository should now be fully installed on your system, the next step is to prepare the code for your first run - [[Setup][Next Page]]
